@@ -1,0 +1,67 @@
+---
+import { companyProfile, landingImages } from '../data/site';
+---
+
+<section id="contact" class="bg-[#f6f1e7] py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:items-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#8d6c3d]">Hours and appointments</p>
+        <h2 class="mt-4 text-4xl font-semibold tracking-[-0.04em] text-[#12201a] sm:text-5xl">
+          Speak to MA & CO through the channel that suits you.
+        </h2>
+        <div class="mt-10 grid gap-5 text-base leading-7 text-[#44514b]">
+          <div class="border-t border-[#d7cebf] pt-5">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">Phone</p>
+            <a href={companyProfile.phoneHref} class="mt-2 block text-xl font-semibold text-[#12201a]">
+              {companyProfile.phoneDisplay}
+            </a>
+          </div>
+          <div class="border-t border-[#d7cebf] pt-5">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">WhatsApp</p>
+            <a
+              href={companyProfile.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              class="mt-2 block text-xl font-semibold text-[#12201a]"
+            >
+              {companyProfile.whatsappDisplay}
+            </a>
+          </div>
+          <div class="border-t border-[#d7cebf] pt-5">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">Email</p>
+            <a href={companyProfile.emailHref} class="mt-2 block text-xl font-semibold break-all text-[#12201a]">
+              {companyProfile.email}
+            </a>
+          </div>
+          <div class="border-t border-[#d7cebf] pt-5">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">Office</p>
+            <p class="mt-2 text-xl font-semibold text-[#12201a]">
+              {companyProfile.addressLine1}, {companyProfile.city}, {companyProfile.postcode}
+            </p>
+          </div>
+          <div class="border-t border-[#d7cebf] pt-5">
+            <p class="text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">Opening hours</p>
+            <div class="mt-3 grid gap-2">
+              {companyProfile.hours.map((item) => (
+                <p>{item}</p>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <figure class="overflow-hidden rounded-[2rem] bg-[#0f1816]">
+          <img src={landingImages.office} alt="MA & CO style office environment" class="h-[34rem] w-full object-cover media-pan" />
+        </figure>
+        <div class="absolute bottom-6 left-6 max-w-sm rounded-[1.75rem] border border-white/10 bg-[rgba(14,24,21,0.8)] p-6 text-white backdrop-blur-xl">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#d4b07a]">Book or message</p>
+          <p class="mt-4 text-lg leading-7 text-white/78">
+            Free consultation routes are live on the main MA & CO site, so this page now sends clients to the same booking and contact points.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Terms of Service | MA & CO Accountants';
+const description = 'Terms of service for MA & CO Accountants. Understand the terms governing our professional relationship.';
+---
+
+<BaseLayout title={title} description={description}>
+  <main class="py-20 lg:py-32">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h1 class="text-4xl md:text-5xl tracking-tight text-zinc-900 mb-8">Terms of Service</h1>
+      <div class="prose prose-zinc max-w-none">
+        <p class="text-lg text-zinc-600 leading-relaxed mb-6">
+          These terms govern the provision of professional services by MA & CO Accountants. By engaging our services, you agree to these terms.
+        </p>
+        <h2 class="text-2xl tracking-tight text-zinc-900 mt-10 mb-4">Scope of Services</h2>
+        <p class="text-zinc-600 leading-relaxed mb-4">
+          We provide tax advisory and accounting services as agreed in our engagement letter. Our services are limited to the specific matters outlined in that letter.
+        </p>
+        <h2 class="text-2xl tracking-tight text-zinc-900 mt-10 mb-4">Professional Standards</h2>
+        <p class="text-zinc-600 leading-relaxed mb-4">
+          We perform our services with reasonable care and skill, in accordance with professional standards applicable to accountants in the United Kingdom.
+        </p>
+        <h2 class="text-2xl tracking-tight text-zinc-900 mt-10 mb-4">Fees and Payment</h2>
+        <p class="text-zinc-600 leading-relaxed mb-4">
+          Our fees are based on the time spent on your matter and are billed in accordance with our engagement letter. Payment terms are as agreed in that letter.
+        </p>
+        <h2 class="text-2xl tracking-tight text-zinc-900 mt-10 mb-4">Limitation of Liability</h2>
+        <p class="text-zinc-600 leading-relaxed mb-4">
+          Our liability to you is limited to the amount of fees paid for the specific service giving rise to the claim. We are not liable for indirect or consequential losses.
+        </p>
+        <h2 class="text-2xl tracking-tight text-zinc-900 mt-10 mb-4">Contact</h2>
+        <p class="text-zinc-600 leading-relaxed">
+          For questions about these terms, please contact us at <a href="mailto:info@macoaccountants.com" class="text-zinc-900 hover:underline">info@macoaccountants.com</a>.
+        </p>
+        <p class="text-sm text-zinc-500 mt-10">
+          Last updated: {new Date().toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' })}
+        </p>
+      </div>
+    </div>
+  </main>
+</BaseLayout>

@@ -1,0 +1,64 @@
+---
+import { companyProfile, landingImages } from '../data/site';
+---
+
+<section id="why-us" class="bg-[#0f1917] py-20 text-white lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.92fr)] lg:items-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#d4b07a]">Why MA & CO</p>
+        <h2 class="mt-4 max-w-2xl text-4xl font-semibold tracking-[-0.04em] sm:text-5xl">
+          A careful, partner-led approach backed by a wider UK accounting practice.
+        </h2>
+        <p class="mt-6 max-w-2xl text-lg leading-8 text-white/72">
+          The main MA & CO site positions the firm as a trusted accounting partner for businesses and individuals across the UK. This landing page now keeps that same credibility while speaking directly to UAE pension tax planning.
+        </p>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2">
+          <div class="border-t border-white/10 pt-5">
+            <h3 class="text-lg font-semibold">Clear step-by-step handling</h3>
+            <p class="mt-2 text-base leading-7 text-white/70">
+              The work is staged properly, with clear next actions and a cleaner document trail from the start.
+            </p>
+          </div>
+          <div class="border-t border-white/10 pt-5">
+            <h3 class="text-lg font-semibold">Plain-English communication</h3>
+            <p class="mt-2 text-base leading-7 text-white/70">
+              Advice stays practical. Clients understand where they are, what matters, and what needs doing next.
+            </p>
+          </div>
+          <div class="border-t border-white/10 pt-5">
+            <h3 class="text-lg font-semibold">Remote and office appointments</h3>
+            <p class="mt-2 text-base leading-7 text-white/70">
+              The firm already offers phone, email, WhatsApp, and booking routes through the live MA & CO website.
+            </p>
+          </div>
+          <div class="border-t border-white/10 pt-5">
+            <h3 class="text-lg font-semibold">Document-heavy matters handled cleanly</h3>
+            <p class="mt-2 text-base leading-7 text-white/70">
+              Residency evidence, HMRC contact, and provider coordination all benefit from a more organised file from day one.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounded-[2rem] border border-white/10 bg-white/5 p-6 backdrop-blur-sm">
+        <figure class="overflow-hidden rounded-[1.5rem]">
+          <img src={landingImages.consultation} alt="MA & CO consultation" class="h-64 w-full object-cover media-pan" />
+        </figure>
+        <div class="mt-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#d4b07a]">Firm detail</p>
+          <h3 class="mt-3 text-2xl font-semibold">{companyProfile.director}</h3>
+          <p class="mt-1 text-base text-white/68">{companyProfile.credentials}</p>
+          <div class="mt-6 space-y-3 text-sm text-white/72">
+            <p>{companyProfile.brand}</p>
+            <p>{companyProfile.legalName}</p>
+            <p>Company Number: {companyProfile.companyNumber}</p>
+            <p>
+              {companyProfile.addressLine1}, {companyProfile.city}, {companyProfile.postcode}
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

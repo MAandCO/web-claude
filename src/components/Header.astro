@@ -1,0 +1,39 @@
+---
+import { companyProfile } from '../data/site';
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[rgba(10,17,15,0.78)] text-white backdrop-blur-md">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <div class="flex items-center">
+        <a href="/" class="flex items-center">
+          <img src="/favicon.png" alt="MA & CO Accountants" class="h-10 w-10 rounded-full object-cover" />
+        </a>
+      </div>
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="#sequence" class="text-sm text-white/70 transition-colors hover:text-white">Why Order Matters</a>
+        <a href="#process" class="text-sm text-white/70 transition-colors hover:text-white">Process</a>
+        <a href="#services" class="text-sm text-white/70 transition-colors hover:text-white">Coverage</a>
+        <a href="#contact" class="text-sm text-white/70 transition-colors hover:text-white">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a
+          href={companyProfile.whatsappHref}
+          target="_blank"
+          rel="noreferrer"
+          class="hidden sm:inline-flex items-center justify-center rounded-full border border-white/20 px-4 py-2 text-sm font-medium text-white transition-colors hover:border-white/40 hover:bg-white/10"
+        >
+          WhatsApp
+        </a>
+        <a
+          href={companyProfile.bookingHref}
+          target="_blank"
+          rel="noreferrer"
+          class="inline-flex items-center justify-center rounded-full bg-[#d4b07a] px-5 py-2.5 text-sm font-semibold text-[#11201a] transition-transform duration-300 hover:-translate-y-0.5"
+        >
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </div>
+</header>

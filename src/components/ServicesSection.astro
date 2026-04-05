@@ -1,0 +1,87 @@
+---
+import { companyProfile, landingImages } from '../data/site';
+---
+
+<section id="services" class="bg-[#eee4d3] py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#8d6c3d]">What we handle</p>
+        <h2 class="mt-4 max-w-2xl text-4xl font-semibold tracking-[-0.04em] text-[#12201a] sm:text-5xl">
+          Practical support before the withdrawal is triggered.
+        </h2>
+        <div class="mt-10 space-y-5">
+          <div class="flex gap-6 border-t border-[#cdbfa7] py-5">
+            <p class="w-12 flex-none text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">A1</p>
+            <div>
+              <h3 class="text-xl font-semibold text-[#12201a]">Relocation facts and UK ties review</h3>
+              <p class="mt-2 text-base leading-7 text-[#44514b]">
+                We assess the facts, identify weak points, and make clear what needs support before any tax conclusion is relied on.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-6 border-t border-[#cdbfa7] py-5">
+            <p class="w-12 flex-none text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">A2</p>
+            <div>
+              <h3 class="text-xl font-semibold text-[#12201a]">UAE TRC and evidence checklist guidance</h3>
+              <p class="mt-2 text-base leading-7 text-[#44514b]">
+                We help you organise the documents HMRC is likely to ask for, from tenancy and banking evidence to supporting residency records.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-6 border-t border-[#cdbfa7] py-5">
+            <p class="w-12 flex-none text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">A3</p>
+            <div>
+              <h3 class="text-xl font-semibold text-[#12201a]">HMRC NT code and correspondence support</h3>
+              <p class="mt-2 text-base leading-7 text-[#44514b]">
+                Once the groundwork is in place, we support the HMRC position and help move the application forward with the right sequence.
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-6 border-t border-b border-[#cdbfa7] py-5">
+            <p class="w-12 flex-none text-sm font-semibold uppercase tracking-[0.24em] text-[#8d6c3d]">A4</p>
+            <div>
+              <h3 class="text-xl font-semibold text-[#12201a]">Pre-withdrawal coordination with your provider</h3>
+              <p class="mt-2 text-base leading-7 text-[#44514b]">
+                We help ensure the file is ready before the pension step happens, reducing delays and avoidable questions later on.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="space-y-6">
+        <figure class="overflow-hidden rounded-[2rem] bg-[#10201a] shadow-[0_28px_80px_rgba(23,31,26,0.18)]">
+          <img src={landingImages.office} alt="Professional accounting office" class="h-[28rem] w-full object-cover media-pan" />
+        </figure>
+        <div class="rounded-[1.75rem] bg-[#10201a] p-8 text-white">
+          <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#d4b07a]">Direct appointment channels</p>
+          <div class="mt-5 grid gap-3 text-sm text-white/74">
+            <a
+              href={companyProfile.bookingHref}
+              target="_blank"
+              rel="noreferrer"
+              class="transition-colors hover:text-white"
+            >
+              Book a free consultation
+            </a>
+            <a
+              href={companyProfile.whatsappHref}
+              target="_blank"
+              rel="noreferrer"
+              class="transition-colors hover:text-white"
+            >
+              WhatsApp {companyProfile.whatsappDisplay}
+            </a>
+            <a href={companyProfile.emailHref} class="transition-colors hover:text-white">
+              {companyProfile.email}
+            </a>
+            <a href={companyProfile.phoneHref} class="transition-colors hover:text-white">
+              {companyProfile.phoneDisplay}
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,42 @@
+---
+import { landingImages } from '../data/site';
+---
+
+<section id="who" class="bg-[#f8f3ea] py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:items-center">
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#8d6c3d]">Who this is for</p>
+        <h2 class="mt-4 max-w-2xl text-4xl font-semibold tracking-[-0.04em] text-[#12201a] sm:text-5xl">
+          Built for clients who want the position handled properly, not rushed through.
+        </h2>
+        <div class="mt-10 grid gap-5 sm:grid-cols-2">
+          <div class="border-t border-[#d8cfbf] pt-4 text-base leading-7 text-[#44514b]">
+            You have already moved to the UAE and you are unsure where your UK tax residence position now sits.
+          </div>
+          <div class="border-t border-[#d8cfbf] pt-4 text-base leading-7 text-[#44514b]">
+            You are planning a significant withdrawal and want the tax work organised before the pension provider is approached.
+          </div>
+          <div class="border-t border-[#d8cfbf] pt-4 text-base leading-7 text-[#44514b]">
+            You need help pulling together a workable UAE evidence file, not just general advice.
+          </div>
+          <div class="border-t border-[#d8cfbf] pt-4 text-base leading-7 text-[#44514b]">
+            You want practical communication, clear next steps, and careful handling of a sensitive matter.
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-3 gap-4">
+        <figure class="overflow-hidden rounded-[1.75rem]">
+          <img src={landingImages.travel} alt="Travel and relocation planning" class="h-72 w-full object-cover media-float" />
+        </figure>
+        <figure class="overflow-hidden rounded-[1.75rem] pt-10">
+          <img src={landingImages.skyline} alt="UAE skyline" class="h-72 w-full object-cover media-float-delayed" />
+        </figure>
+        <figure class="overflow-hidden rounded-[1.75rem]">
+          <img src={landingImages.consultation} alt="Advisor consultation" class="h-72 w-full object-cover media-float" />
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>

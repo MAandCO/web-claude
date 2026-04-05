@@ -1,0 +1,49 @@
+---
+import { companyProfile, landingImages } from '../data/site';
+---
+
+<section class="relative isolate overflow-hidden bg-[#08100f] py-20 text-white lg:py-28">
+  <img src={landingImages.hero} alt="Dubai skyline" class="absolute inset-0 h-full w-full object-cover opacity-35 hero-pan" />
+  <div class="absolute inset-0 bg-[linear-gradient(135deg,rgba(8,16,15,0.92),rgba(8,16,15,0.7))]"></div>
+  <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <p class="text-xs font-semibold uppercase tracking-[0.28em] text-[#d4b07a]">Final CTA</p>
+      <h2 class="mt-4 text-4xl font-semibold tracking-[-0.04em] sm:text-5xl">
+        Ready to map the tax steps before the pension moves?
+      </h2>
+      <p class="mt-6 max-w-2xl text-lg leading-8 text-white/74">
+        This page now routes clients to the same live MA & CO contact channels used across the main website: booking, phone, WhatsApp, and email.
+      </p>
+      <div class="mt-10 flex flex-col gap-4 sm:flex-row">
+        <a
+          href={companyProfile.bookingHref}
+          target="_blank"
+          rel="noreferrer"
+          class="inline-flex items-center justify-center rounded-full bg-[#d4b07a] px-8 py-4 text-base font-semibold text-[#10201a] transition-transform duration-300 hover:-translate-y-0.5"
+        >
+          Book a free consultation
+        </a>
+        <a
+          href={companyProfile.whatsappHref}
+          target="_blank"
+          rel="noreferrer"
+          class="inline-flex items-center justify-center rounded-full border border-white/16 bg-white/6 px-8 py-4 text-base font-medium text-white transition-colors hover:border-white/30 hover:bg-white/10"
+        >
+          WhatsApp the team
+        </a>
+      </div>
+      <div class="mt-10 grid gap-3 text-sm text-white/68 sm:grid-cols-2">
+        <a href={companyProfile.phoneHref} class="transition-colors hover:text-white">
+          Call {companyProfile.phoneDisplay}
+        </a>
+        <a href={companyProfile.emailHref} class="transition-colors hover:text-white">
+          Email {companyProfile.email}
+        </a>
+        <p>{companyProfile.addressLine1}, {companyProfile.city}, {companyProfile.postcode}</p>
+        <a href={companyProfile.checklistHref} class="transition-colors hover:text-white">
+          Request the checklist by email
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

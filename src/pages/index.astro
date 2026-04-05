@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import ProblemSection from '../components/ProblemSection.astro';
+import ProcessSection from '../components/ProcessSection.astro';
+import WhoSection from '../components/WhoSection.astro';
+import ServicesSection from '../components/ServicesSection.astro';
+import WhyPlanningSection from '../components/WhyPlanningSection.astro';
+import WhyUsSection from '../components/WhyUsSection.astro';
+import CTASection from '../components/CTASection.astro';
+import { companyProfile } from '../data/site';
+
+const title = 'UAE Pension Tax Planning | MA & CO Accountants';
+const description = 'Specialist UAE pension tax planning for UK-connected individuals. MA & CO Accountants helps you review residence status, organise UAE evidence, secure the right HMRC position, and coordinate the withdrawal in the correct order.';
+const canonical = 'https://www.maandcoaccountants.com/uae-pension-tax';
+
+const structuredData = JSON.stringify({
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": companyProfile.brand,
+  "description": description,
+  "url": "https://www.maandcoaccountants.com",
+  "telephone": "+442081588499",
+  "email": companyProfile.email,
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": companyProfile.addressLine1,
+    "addressLocality": companyProfile.city,
+    "postalCode": companyProfile.postcode,
+    "addressCountry": "GB"
+  },
+  "areaServed": {
+    "@type": "Country",
+    "name": "United Arab Emirates"
+  },
+  "serviceType": "Tax Advisory Services",
+  "knowsAbout": ["UK Tax Residency", "UAE Tax Residency Certificate", "HMRC NT Code", "UK Pension Withdrawal", "Statutory Residence Test"],
+  "openingHours": ["Mo-We 09:00-18:00", "Th-Fr 09:00-17:00", "Sa 09:00-16:00"]
+});
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonical={canonical}
+  structuredData={structuredData}
+>
+  <Hero />
+  <ProblemSection />
+  <ProcessSection />
+  <WhoSection />
+  <ServicesSection />
+  <WhyPlanningSection />
+  <WhyUsSection />
+  <CTASection />
+</BaseLayout>

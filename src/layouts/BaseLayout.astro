@@ -1,0 +1,33 @@
+---
+import '../styles/globals.css';
+import SEOHead from '../components/SEOHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  ogImage?: string;
+  structuredData?: string;
+}
+
+const { title, description, canonical, ogImage, structuredData } = Astro.props;
+---
+
+<html lang="en">
+  <head>
+    <SEOHead
+      title={title}
+      description={description}
+      canonical={canonical}
+      ogImage={ogImage}
+      structuredData={structuredData}
+    />
+  </head>
+  <body class="font-sans antialiased text-[#12201a] bg-[#f5efe4]">
+    <Header />
+    <slot />
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,34 @@
+---
+import { companyProfile } from '../data/site';
+---
+
+<footer class="border-t border-white/10 bg-[#08110f] text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 gap-8 md:grid-cols-[1.2fr_0.8fr_0.8fr]">
+      <div>
+        <img src="/favicon.png" alt="MA & CO Accountants" class="mb-4 h-12 w-12 rounded-full object-cover" />
+        <p class="max-w-sm text-sm leading-relaxed text-white/66">
+          Specialist tax support for UK-connected individuals who have relocated to the UAE and want the pension step handled in the right order.
+        </p>
+      </div>
+      <div>
+        <h3 class="mb-4 text-sm font-semibold uppercase tracking-[0.24em] text-[#d4b07a]">Legal</h3>
+        <ul class="space-y-2 text-sm text-white/66">
+          <li>{companyProfile.legalName}</li>
+          <li>Company Number: {companyProfile.companyNumber}</li>
+          <li>
+            <a href="/privacy" class="transition-colors hover:text-white">Privacy Policy</a>
+          </li>
+          <li>
+            <a href="/terms" class="transition-colors hover:text-white">Terms of Service</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 border-t border-white/10 pt-8">
+      <p class="text-sm text-white/45">
+        &copy; {new Date().getFullYear()} MA & CO Accountants. All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
